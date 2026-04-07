@@ -1,0 +1,13 @@
+3fa574e19c434755e593a5aedc88adee *DESCRIPTION
+fdf0de9951805d61611e50c4e4cad209 *NAMESPACE
+95eb6a37f8f85c32304803cc7b06492c *R/MEkink.R
+22e0d0272064814e00ee50a3ceaedd37 *R/MEregress.R
+c1f5bd6f38e0a85b9eb46c525286ef14 *R/MEskink.R
+d55d389d967e58dd08ebe2c3d8dfd579 *R/plot.MEskink.R
+2b2526b501e392426c3b391776bedee0 *README.md
+5b26e884858bdba4fc70a0cf495b7ecf *inst/CITATION
+2852eeb64feada01b9710b7ecb6e7e61 *inst/WORDLIST
+dc223071d9d0241b372860fbaa9c6949 *man/MEkink.Rd
+bd75df52a61b21f451c4b875cde8db6c *man/MEregress.Rd
+8bdbf0e9a51ffe55e8420d4861cc5faf *man/MEskink.Rd
+5c3c1afe070d9ee9692f8813d2db8c07 *man/plot.MEskink.Rd

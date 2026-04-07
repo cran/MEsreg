@@ -1,0 +1,12 @@
+bibentry(
+  bibtype = "Manual",
+  title = "MEsreg: Generalized Maximum Entropy Estimation for Smooth Transition and Kink Regression Models",
+  author = c(
+    person("Woraphon", "Yamaka"),
+    person("Paravee", "Maneejuk"),
+    person("Nuttaphong", "Kaewtathip")
+  ),
+  year = 2026,
+  note = "R package version 0.1.0",
+  url = "https://cran.r-project.org/package=MEsreg"
+)
